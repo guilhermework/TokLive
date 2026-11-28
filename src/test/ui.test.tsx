@@ -332,7 +332,7 @@ describe('conta e link do overlay', () => {
 
   it('o link do overlay usa "#" para funcionar no GitHub Pages e só grava opções fora do padrão', () => {
     const on = { showRanking: true, showFeed: true, showGoal: true, showNames: true };
-    expect(buildOverlayUrl('https://vortexot.github.io/TokLive/', 'abc123', on)).toBe('https://vortexot.github.io/TokLive/#/overlay/abc123');
+    expect(buildOverlayUrl('https://guilhermework.github.io/TokLive/', 'abc123', on)).toBe('https://guilhermework.github.io/TokLive/#/overlay/abc123');
     expect(buildOverlayUrl('http://localhost:5173/app.html#/arena', 'abc123', { ...on, showFeed: false, showNames: false })).toBe('http://localhost:5173/app.html#/overlay/abc123?feed=0&nomes=0');
   });
 });
