@@ -48,7 +48,7 @@ Presentes reais viram presentes do jogo pelo valor em diamantes: 0–9 Faísca, 
 
 ### Publicação (GitHub Pages)
 
-O site publicado: **https://vortexot.github.io/TokLive/**
+O site publicado: **https://guilhermework.github.io/TokLive/**
 
 O Pages serve a raiz da branch `main`. Por isso o projeto é plano (sem pastas aninhadas) e o build escreve direto na raiz:
 
